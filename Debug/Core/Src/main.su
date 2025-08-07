@@ -1,0 +1,10 @@
+../Core/Src/main.c:70:5:main	16	static
+../Core/Src/main.c:180:6:SystemClock_Config	88	static
+../Core/Src/main.c:222:13:MX_GPIO_Init	40	static
+../Core/Src/main.c:260:7:fuzzy_min_f	16	static
+../Core/Src/main.c:266:7:fuzzy_max_f	16	static
+../Core/Src/main.c:272:7:fuzzy_trian_f	24	static
+../Core/Src/main.c:281:7:fuzzy_trap1_f	24	static
+../Core/Src/main.c:289:7:fuzzy_trap2_f	24	static
+../Core/Src/main.c:296:7:FUZZY_FUNCTION_FLOAT	192	static
+../Core/Src/main.c:582:6:Error_Handler	4	static,ignoring_inline_asm
